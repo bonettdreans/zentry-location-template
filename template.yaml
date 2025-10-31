@@ -1,0 +1,57 @@
+# ============================================
+# TEMPLATE LOCATIONS - INNOVATECH
+# Registro de templates disponíveis no Backstage
+# ============================================
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: software-templates
+  title: Software Templates
+  description: Catálogo de templates para criação de novos projetos
+  tags:
+    - templates
+    - scaffolder
+spec:
+  type: url
+  targets:
+    # BACKEND TEMPLATES
+    # - https://gitlab.com/innovatech/templates/python-fastapi-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/python-flask-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/nodejs-express-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/nodejs-nestjs-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/golang-gin-template/blob/main/template.yaml
+    
+    # # FRONTEND TEMPLATES
+    # - https://gitlab.com/innovatech/templates/react-vite-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/nextjs-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/react-native-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/vue3-template/blob/main/template.yaml
+    
+    # # MOBILE TEMPLATES
+    # - https://gitlab.com/innovatech/templates/ios-swift-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/android-kotlin-template/blob/main/template.yaml
+    
+    # # DATA & ML TEMPLATES
+    # - https://gitlab.com/innovatech/templates/ml-model-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/airflow-dag-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/spark-job-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/dbt-project-template/blob/main/template.yaml
+    
+    # # BLOCKCHAIN TEMPLATES
+    # - https://gitlab.com/innovatech/templates/solidity-contract-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/hardhat-project-template/blob/main/template.yaml
+    
+    # # INFRASTRUCTURE TEMPLATES
+    # - https://gitlab.com/innovatech/templates/terraform-module-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/helm-chart-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/docker-image-template/blob/main/template.yaml
+    
+    # # LIBRARY TEMPLATES
+    # - https://gitlab.com/innovatech/templates/npm-package-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/python-library-template/blob/main/template.yaml
+    
+    # # DOCUMENTATION TEMPLATES
+    # - https://gitlab.com/innovatech/templates/techdocs-template/blob/main/template.yaml
+    # - https://gitlab.com/innovatech/templates/api-documentation-template/blob/main/template.yaml
